@@ -225,7 +225,6 @@ At the end of enrichment work, report:
 - fully enriched rows
 - rows with missing data
 - companies that appear shut down or unreachable
-
 ## Usage
 
 Example with Python:
